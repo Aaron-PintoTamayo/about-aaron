@@ -1,7 +1,6 @@
 :root {
   --text: #1a1a1a;
   --muted: #666;
-  --line: #ccc;
   --accent: #d9480f;
 
   color-scheme: light;
@@ -73,48 +72,4 @@ dt {
 
 dd {
   margin: 0;
-}
-
-summary {
-  width: fit-content;
-  margin-top: 8px;
-  cursor: pointer;
-}
-
-form {
-  display: grid;
-  gap: 4px;
-  margin-top: 16px;
-}
-
-input,
-textarea {
-  width: 100%;
-  margin-bottom: 12px;
-  padding: 8px 10px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  color: inherit;
-  background: #fff;
-  font: inherit;
-}
-
-textarea {
-  resize: vertical;
-}
-
-button {
-  justify-self: start;
-  padding: 8px 20px;
-  border: 0;
-  border-radius: 4px;
-  color: #fff;
-  background: var(--text);
-  font: inherit;
-  cursor: pointer;
-}
-
-button:disabled {
-  opacity: 0.6;
-  cursor: default;
 }
